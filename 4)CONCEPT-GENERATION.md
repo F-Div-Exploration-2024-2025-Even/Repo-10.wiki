@@ -1,8 +1,11 @@
 ## 4.1 LIST OF FUNCTIONS
 
+![image](https://github.com/user-attachments/assets/27c203ce-cbf6-4121-b54c-601477f12a15)
+
+
 ## 4.2 FUNCTION TREE
 
-![image](https://github.com/user-attachments/assets/27c203ce-cbf6-4121-b54c-601477f12a15)
+
 
 ## 4.3 MORPHOLOGICAL CHART
 
