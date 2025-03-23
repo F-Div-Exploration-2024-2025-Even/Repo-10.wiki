@@ -9,3 +9,5 @@
 ![image](https://github.com/user-attachments/assets/0f1ea945-b730-44e2-ae13-b558ef189265)
 
 ## 4.4 GENERATED CONCEPTS
+
+![image](https://github.com/user-attachments/assets/34ad81ce-906a-430c-9f17-7e5778588647)
