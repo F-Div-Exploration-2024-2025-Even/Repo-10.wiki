@@ -1,4 +1,5 @@
 COMPONENT USED: 1.AUDINO MEGA 2560 2.BLUETOOTH HC05 3.DC MOTER 4. HXD BUZZER
+
 https://youtu.be/Cs5GuFEjZIg?si=_BF07Gqi_rrxs-8r
 
 1.The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 microcontroller. It is designed for complex projects requiring more I/O pins, memory, and processing power than standard Arduino boards like the Uno. Key Features:
