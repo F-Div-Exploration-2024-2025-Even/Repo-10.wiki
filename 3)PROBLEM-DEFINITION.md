@@ -9,4 +9,9 @@ Design a semi-automatic kinetic sculpture designed to operate using either a bat
 
 Problem definition version 1.2
 
+Design a semi-automatic kinetic sculpture designed to operate using either a battery or a direct electric power source, depending on necessity. The sculpture should be lightweight, portable, and constructed with materials that ensure high durability.The sculpture must not exceed dimensions of 1.5 cubic feet, have a budget of no more than Rs. 5000, weigh less than 4 kg, and should be of wood brown color and circular shape. The model should be built within a month.
+
+Problem definition version 1.3
+
+Design a semi-automatic kinetic sculpture designed to operate using either a battery or a direct electric power source, depending on necessity. The sculpture should be lightweight, portable, and constructed with materials that ensure high durability.The sculpture must not exceed dimensions of 1.5 cubic feet, have a budget of no more than Rs. 5000, weigh less than 4 kg, and should be of wood brown color and circular shape. The model should be built within a month.
 
