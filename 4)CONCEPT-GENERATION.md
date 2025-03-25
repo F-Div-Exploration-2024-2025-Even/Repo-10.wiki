@@ -9,7 +9,7 @@
 
 ## 4.3 MORPHOLOGICAL CHART
 
-![image](https://github.com/user-attachments/assets/0f1ea945-b730-44e2-ae13-b558ef189265)
+![image](https://github.com/user-attachments/assets/e38eddde-b438-4bd7-9da2-ddfa297710d9)
 
 ## 4.4 GENERATED CONCEPTS
 
