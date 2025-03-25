@@ -5,7 +5,7 @@
 
 ## 4.2 FUNCTION TREE
 
-![image](https://github.com/user-attachments/assets/d8952bea-d4e6-4563-b630-d2e0c1188ba1)
+![image](https://github.com/user-attachments/assets/9019a85d-8604-4c48-9ff0-ee1cfa7ff80b)
 
 ## 4.3 MORPHOLOGICAL CHART
 
