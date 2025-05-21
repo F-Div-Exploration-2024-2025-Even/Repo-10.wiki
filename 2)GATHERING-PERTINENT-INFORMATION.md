@@ -1,8 +1,8 @@
-COMPONENT USED: 1.AUDINO MEGA 2560 2.BLUETOOTH HC05 3.DC MOTER 4. HXD BUZZER
+COMPONENT USED: 1.AUDINO MEGA 2560 2.BLUETOOTH HC05 3.DC MOTER 
 
 Reference Video:
 
-https://youtu.be/Cs5GuFEjZIg?si=_BF07Gqi_rrxs-8r
+https://youtu.be/qnqgC4nvdYM?si=GypuYNarNJYtfnLS
 
 1.The Arduino Mega 2560 is a microcontroller board based on the ATmega2560 microcontroller. It is designed for complex projects requiring more I/O pins, memory, and processing power than standard Arduino boards like the Uno. Key Features:
 
@@ -22,8 +22,6 @@ Direction: Easily reversed by swapping the polarity of the supply voltage.
 
 Advantages Simple design and operation. High starting torque. Precise speed control. Can operate on battery power, making it portable.
 
-HXD Buzzer It acts as an audio indicator for different system states. Examples of usage: Beep when the bot starts. Beep when the pattern is completed. Error alert if something goes wrong.
-
 Bluetooth HC-05 The HC-05 Bluetooth module allows wireless communication between the Arduino and a smartphone. This enables:
 
-Remote motor control via a mobile app or Bluetooth terminal. Sending pattern selection commands to the bot.
+Remote motor control via a mobile app or Bluetooth terminal. Sending pattern selection commands to the sculpture.
