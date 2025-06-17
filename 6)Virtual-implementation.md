@@ -9,6 +9,8 @@
 # circuit diagram
 ![image](https://github.com/user-attachments/assets/edd1f4a8-5f7a-4232-994c-097b32e13ff4)
 # flow chart
+![image](https://github.com/user-attachments/assets/0cad5d96-3577-4db9-bc1a-92d82539c3c2)
+
 # BOM
 Sl. No. | Part Name / drawing | Person Responsible | Name of the material | Specification | Qty | Fabrication process if needed
 -- | -- | -- | -- | -- | -- | --
