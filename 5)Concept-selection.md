@@ -1,5 +1,16 @@
 # assigning weightage
 ![image](https://github.com/user-attachments/assets/5902d8d5-2500-43cc-82f5-bebdc702345e)
+
+|Objectives | Weights|
+|illusion | 9|
+Ease of use | 6|
+Portability | 5
+Aesthetic | 8
+Cost | 7
+
+<!--EndFragment-->
+</body>
+</html>
 # pugh chart
 ![image](https://github.com/user-attachments/assets/c446e097-da0e-4c56-a086-1f64296f78d6)# #
 # justification
