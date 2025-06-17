@@ -22,6 +22,4 @@ Direction: Easily reversed by swapping the polarity of the supply voltage.
 
 Advantages Simple design and operation. High starting torque. Precise speed control. Can operate on battery power, making it portable.
 
-Bluetooth HC-05 The HC-05 Bluetooth module allows wireless communication between the Arduino and a smartphone. This enables:
-
-Remote motor control via a mobile app or Bluetooth terminal. Sending pattern selection commands to the sculpture.
+IR sensor: act as input to identify object. 
