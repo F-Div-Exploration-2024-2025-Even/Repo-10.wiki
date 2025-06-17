@@ -1,6 +1,15 @@
 ## 4.1 LIST OF FUNCTIONS
 
-![image](https://github.com/user-attachments/assets/dc1e7687-a346-4fbf-ae37-2e6623a9a303)
+TEAM5 | Functions from User Perspective | Functions from Designer perspective
+-- | -- | --
+1 | Rotational Display | Friction Management(Smooth rotation)
+2 |   | Functional mechanism
+3 | Entertainment Feature | Music unit
+4 |   | Seamless integration of features
+5 |   | Integrated with illumunating unit
+6 | Indicator for Operation | Signal Processing
+7 |   | Conversion of Data
+
 
 
 ## 4.2 FUNCTION TREE
@@ -13,7 +22,13 @@
 
 ## 4.4 GENERATED CONCEPTS
 
-![image](https://github.com/user-attachments/assets/8e149adf-8600-44ba-af3d-a604ed58cd10)
+Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
+-- | -- | -- | -- | -- | --
+1 | Rotational mechanism | DC-gear | dc motor | servo motor | dc motor
+2 | Mechanisum actuators | belt-drive | gear | double crank | gear
+3 | Music unit | mechanical music box | inbuilt mp3 player | dc motor vibration based | inbuilt mp3 player
+4 | movement of sculptor | rotational | rotational | rotational | rotational
+
 # design 1
 ![image](https://github.com/user-attachments/assets/bce44ee8-3440-4597-954b-c075a7b8b333)
 # design 2
