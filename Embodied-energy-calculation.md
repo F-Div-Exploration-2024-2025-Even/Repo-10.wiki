@@ -1,4 +1,4 @@
-
+### Embodied Energy Calculation:
 | Material                        | Length [m] | Width/Diameter [m] | Thickness [m] | Volume [m³] | Weight [kg] | Quantity | Total Weight [kg] | Unit EE [MJ/kg] | Total EE [MJ] |
 |----------------------------------|------------|---------------------|---------------|-------------|-------------|----------|-------------------|------------------|---------------|
 | Acrylic Sheet                   | 0.3        | 0.2                 | 0.012         | 0.00144     | 1.44        | 2        | 1.44              | 117              | 168.48        |
