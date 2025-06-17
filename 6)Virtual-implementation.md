@@ -10,4 +10,19 @@
 ![image](https://github.com/user-attachments/assets/edd1f4a8-5f7a-4232-994c-097b32e13ff4)
 # flow chart
 # BOM
-![image](https://github.com/user-attachments/assets/b530e456-c7f1-4a9f-b336-864c836214a3)
+Sl. No. | Part Name / drawing | Person Responsible | Name of the material | Specification | Qty | Fabrication process if needed
+-- | -- | -- | -- | -- | -- | --
+1 | kinetic wheel | aditya | acrylic sheet | 24cm x 3mm | 4 | laser cutting
+2 | kinetic body | pavitra | acrylic sheet | 30cm x 50 m x 8mm | 1 | laser cutting
+3 | shaft | annapurna | hallow pipe(aluminium) | 8mm | 2 | N/A
+4 | shaft | gaurav | hallow pipe(aluminium) | 10mm | 2 | N/A
+5 | base | aditya | foam | 30cm x 50 m x 8mm | 2 | N/A
+6 | base | pavitra | U-clamps | 1.5 inch | 2 | N/A
+7 | base | annapurna | aluminium angle | 45 x 25 cm | 4 | N/A
+8 | base | gaurav | screw | 4mm | 6 | N/A
+9 | base | aditya | screw | 6mm | 6 | N/A
+10 | dc motor | pavitra | off the shelf(OTS) component |   | 2 | N/A
+11 | adaptor | annpurna | off the shelf(OTS) component |   | 2 | N/A
+12 | aurdino | gaurav | off the shelf(OTS) component |   | 1 | N/A
+13 | ir sensor | aditya | off the shelf(OTS) component |   | 1 | N/A
+  
