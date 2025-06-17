@@ -15,7 +15,7 @@
 ---
 ---
 ### Embodied Energy Calculation By Alternative materials which have lesser embodied energy : 
-| Material                          | Volume [m³] | Alt Weight [kg] | Alt Unit EE [MJ/kg] | Alt Total EE [MJ] |
+| Material                          | Volume [m³] |  Weight [kg] |  Unit EE [MJ/kg] |Total EE [MJ] |
 |-----------------------------------|-------------|------------------|---------------------|-------------------|
 | Polycarbonate Sheet (Rectangular) | 0.00144     | 1.728            | 80                  | 138.24            |
 | Polycarbonate Sheet (Circular 3cm, 6mm) | 0.000025 | 0.030       | 80                  | 2.40              |
