@@ -30,4 +30,4 @@ Sl. No. | Part Name / drawing | Person Responsible | Name of the material | Spec
   
 ## Motor and Adaptor selection:
 ---
-![image](https://github.com/user-attachments/assets/31723226-4710-42af-a9c2-71a3af66e72c)
+![WhatsApp Image 2025-06-18 at 22 26 36_f209e52e](https://github.com/user-attachments/assets/023a3202-9c20-4579-be92-1ccdf0ccb5c0)
