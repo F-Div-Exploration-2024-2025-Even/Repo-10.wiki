@@ -29,4 +29,5 @@ Sl. No. | Part Name / drawing | Person Responsible | Name of the material | Spec
 13 | ir sensor | aditya | off the shelf(OTS) component |   | 1 | N/A
   
 ## Motor and Adaptor selection:
-![WhatsApp Image 2025-06-18 at 22 09 31_d54c4994](https://github.com/user-attachments/assets/83303bfb-c75f-42f4-ae8e-41170087553f)
+---
+![image](https://github.com/user-attachments/assets/31723226-4710-42af-a9c2-71a3af66e72c)
