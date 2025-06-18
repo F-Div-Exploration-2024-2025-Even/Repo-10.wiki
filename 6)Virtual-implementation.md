@@ -28,3 +28,5 @@ Sl. No. | Part Name / drawing | Person Responsible | Name of the material | Spec
 12 | aurdino | gaurav | off the shelf(OTS) component |   | 1 | N/A
 13 | ir sensor | aditya | off the shelf(OTS) component |   | 1 | N/A
   
+## Motor and Adaptor selection:
+![WhatsApp Image 2025-06-18 at 22 09 31_d54c4994](https://github.com/user-attachments/assets/83303bfb-c75f-42f4-ae8e-41170087553f)
